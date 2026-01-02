@@ -1,1 +1,4 @@
 this is file 2 for git 
+
+addding content
+adding 3rd line 
